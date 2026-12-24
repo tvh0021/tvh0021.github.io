@@ -2,75 +2,237 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research · Trung Ha, PhD</title>
+<title>Research by Trung Ha, PhD</title>
 <meta name="description" content="Black-hole accretion simulations, aweSOM for finding current sheets in plasma turbulence, and turbulence traced by young stars.">
+<link rel="canonical" href="https://tvh0021.github.io/research.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Trung Ha, PhD">
-<meta property="og:title" content="Research · Trung Ha, PhD">
-<meta property="og:description" content="Black-hole accretion simulations, aweSOM for finding current sheets in plasma turbulence, and turbulence traced by young stars.">
 <meta property="og:url" content="https://tvh0021.github.io/research.html">
+<meta property="og:site_name" content="Trung Ha, PhD">
+<meta property="og:title" content="Research by Trung Ha, PhD">
+<meta property="og:description" content="Black-hole accretion simulations, aweSOM for finding current sheets in plasma turbulence, and turbulence traced by young stars.">
 <meta property="og:image" content="https://tvh0021.github.io/assets/star-trails-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Star trails above a dark landscape">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,600;1,200;1,300;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<meta name="theme-color" content="#0d1922">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=13">
+<noscript><style>.fall-deck, .controls > .segmented, .controls > button, .pause, .cube-deck, .beam, .rate-block > div:last-child, .rate-readout, .vsf, .legends, .cube-words .quiet, .fall-view canvas, .cube-stage canvas, .space canvas { display: none; } .clouds, .rate-block { grid-template-columns: minmax(0, 1fr); } .rate-block > div { max-width: 46rem; } .film-frame { aspect-ratio: auto; } .film video { position: static; width: 100%; }</style></noscript>
 </head>
-<body>
-<header class="site-nav"><nav class="wrap" aria-label="Primary">
+<body class="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><nav class="wrap" aria-label="Primary">
   <a class="mark" href="index.html">Trung Ha</a>
-  <ul><li><a href="index.html">Home</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="cv.html">CV</a></li><li><a href="https://tvh0021.github.io/design/">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+  <ul><li><a href="index.html">Home</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="cv.html">CV</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
 </nav></header>
-<main>
-  <div class="page-head wrap">
-    <h1>Research</h1>
-    <p>As a postdoctoral researcher, I am developing a reproducible framework that frontier LLMs can leverage to write state-of-the-art GRMHD simulations. Check back soon for more details on this project.</p>
-  </div>
-  <div class="wrap">
-    <article class="project" id="accretion">
-      <div class="text">
-        <p class="kind">Hydrodynamic simulation</p>
-        <h3>Black-hole accretion across scales</h3>
-        <p>Current galaxy simulations reproduce accretion-flow morphology at galaxy and event-horizon scales, but the dynamics between the Bondi radius and the outer edge of the accretion disk remain poorly understood. I address this gap with a suite of zoom-in hydrodynamic simulations of multiphase accretion flows and jet feedback motivated by observations of M87. These results provide boundary and initial conditions at the horizon scale for future GRMHD simulations and more accurate subgrid models for cosmological simulations.</p>
-        <div class="links"><a href="assets/multiscale-proj-xandz.pdf">Simulation figure (PDF)</a><a href="https://www.athena-astro.app/">Athena++</a></div>
-      </div>
-      <figure class="print ember"><a class="zoom" href="assets/accretion-disk.png"><img src="assets/accretion-disk.png" width="800" height="266" loading="lazy" alt="Gas density in a jet-feedback simulation around a supermassive black hole"></a><figcaption>Projected gas density showing an accretion disk around a supermassive black hole.</figcaption></figure>
-    </article>
-    <article class="project" id="awesom">
-      <div class="text">
-        <p class="kind">Machine learning and open-source software</p>
-        <h3>Finding current sheets with aweSOM</h3>
-        <p>Magnetohydrodynamic turbulence is common throughout the universe. In strongly magnetized regions, intermittency forms current sheets. These sheets can undergo tearing-mode instability, driving magnetic reconnection, which contributes to plasma heating and non-thermal particle acceleration. As a predoctoral fellow at the Simons Foundation, I developed aweSOM to segment and track current sheets in three-dimensional plasma simulations with self-organizing maps. In test cases, aweSOM effectively segments current sheets across simulation snapshots.</p>
-        <div class="links"><a href="https://github.com/tvh0021/aweSOM">Code on GitHub</a><a href="https://iopscience.iop.org/article/10.3847/2041-8213/add47b">ApJ Letters paper</a><a href="https://joss.theoj.org/papers/10.21105/joss.07613">JOSS paper</a></div>
-      </div>
-      <figure class="print"><a class="zoom" href="assets/awesom.webp"><img src="assets/awesom.webp" width="1600" height="1486" loading="lazy" alt="Current density in a plasma simulation and the clusters aweSOM assigns to current sheets"></a><figcaption>Current density in a particle-in-cell simulation, and the current sheets aweSOM identifies.</figcaption></figure>
-    </article>
-    <article class="project" id="turbulence">
-      <div class="text">
-        <p class="kind">Observations and inference</p>
-        <h3>Turbulence traced by young stars</h3>
-        <p>Stars form in the turbulent molecular gas of the interstellar medium. After they form, they decouple from the surrounding gas but retain their prenatal kinematics. Using Gaia astrometry and APOGEE-2, I calculated velocity structure functions for young stars in four nearby star-forming regions and compared them with those of Hα and CO gas. I found a common turbulence scaling across the four regions, along with evidence of local supernova energy injection in Orion and Ophiuchus.</p>
-        <div class="links"><a href="https://iopscience.iop.org/article/10.3847/1538-4357/ac76bf">2022 paper</a><a href="https://iopscience.iop.org/article/10.3847/2041-8213/abd8c9">2021 paper</a><a href="https://www.youtube.com/watch?v=MugMF6rlCkE">AAS interview</a></div>
-      </div>
-      <figure class="print"><a class="zoom" href="assets/stellar-turbulence.webp"><img src="assets/stellar-turbulence.webp" width="1600" height="837" loading="lazy" alt="Young-star velocities over Hα maps of Orion, Ophiuchus, and Perseus-Taurus"></a><figcaption>Foreground: young stars, background: Hα emission in Orion, Ophiuchus, and Perseus-Taurus.</figcaption></figure>
-    </article>
-  </div>
-  <section><div class="wrap">
-    <h2>Earlier work</h2>
-    <div class="others">
-      <article><a class="zoom" href="assets/weak-line-quasars.webp"><img class="thumb" src="assets/weak-line-quasars.webp" width="1400" height="945" loading="lazy" alt="C IV distance against Eddington ratio for quasars"></a><h3>Weak-line quasars</h3><p>Weak-line quasars are a subset of luminous active galactic nuclei whose spectra show unusually weak Lyα + N V λ1240 emission, C IV λ1549 emission, or both. My work presented evidence pointing to a high-dimensional correlation between quasar C IV spectral properties and accretion rate, effectively uniting the WLQ subset with the wider Type 1 quasar population.</p><a href="https://iopscience.iop.org/article/10.3847/1538-4357/acd04d">Read the paper</a></article>
-      <article><a class="zoom" href="assets/neural-style-transfer.webp"><img class="thumb" src="assets/neural-style-transfer.webp" width="1800" height="574" loading="lazy" alt="Milky Way Hα map processed with neural style transfer"></a><h3>Neural style transfer</h3><p>I helped M.S. students in the AI summer program at UNT apply the pretrained VGG-19 network to Milky Way maps from the Wisconsin H-Alpha Mapper survey. Using the Orion Molecular Cloud Complex as a reference, neural style transfer identified other star-forming regions in the Milky Way. The method offers a quick way to identify targets for future sky surveys.</p><a href="assets/neuralstyletransfer_pres.pdf">Poster (PDF)</a></article>
-      <article><a class="zoom" href="assets/binary-neutron-stars.JPG"><img class="thumb" src="assets/binary-neutron-stars.JPG" width="1195" height="1193" loading="lazy" alt="Binary neutron star simulation"></a><h3>Binary neutron stars</h3><p>As an undergraduate research student at RIT's Center for Computational Relativity and Gravitation from 2018 to 2020, I modified and documented the LORENE initial-data code to generate physically motivated binary neutron stars before merger. I also ran GRMHD simulations of BNS mergers with the Einstein Toolkit and presented the results at the 2019 Midwest Relativity Meeting.</p><a href="assets/bns_pres.pdf">Presentation (PDF)</a></article>
+<main id="main" tabindex="-1">
+<div class="research-top"><img src="assets/star-trails.webp" width="1432" height="1432" alt="" fetchpriority="high">
+<div class="wrap page-head research-head">
+  <h1>Research</h1>
+  <div><p class="lead">As a postdoctoral researcher, I am developing agentic coding skills and workflows that enable a large language model to write state-of-the-art numerical relativity codes.</p>
+  <p class="lead">My project aims to add a physical resistivity module to <a href="https://github.com/tvh0021/AsterX">AsterX</a>.</p>
+  <div class="links jump"><a href="#accretion">Black-hole accretion</a><a href="#awesom">Plasma turbulence</a><a href="#turbulence">Stellar turbulence</a><a href="#earlier">Earlier work</a></div></div>
+</div></div>
+
+<section class="project" id="accretion"><div class="wrap">
+  <div class="project-head">
+    <h2>Black-hole accretion across scales</h2>
+    <div class="text stack">
+      <p>Current galaxy simulations reproduce accretion-flow morphology at galaxy and event-horizon scales, but the dynamics between the Bondi radius and the outer edge of the accretion disk remain poorly understood. I address this gap with zoom-in hydrodynamic simulations of multiphase gas and jet feedback, modeled on M87. The results supply boundary and initial conditions for future GRMHD simulations, and better subgrid models for cosmological ones.</p>
+      <p>The runs use Athena++ in a box 128 kpc wide, with up to 20 levels of refinement, on 400,000 CPU hours I was awarded through NSF ACCESS.</p>
+      <div class="links"><a href="assets/multiscale-proj-xandz.pdf">Simulation figure (PDF)</a><a href="https://www.athena-astro.app/">Athena++</a></div>
     </div>
-  </div></section>
+  </div>
+</div>
+<div class="fall">
+  <div class="fall-view">
+    <img src="assets/figures/zoom/m87-920myr-1-25kpc.webp" width="1400" height="1400" draggable="false" alt="Simulated gas in the galaxy M87, in a view 25 kiloparsecs across">
+    <canvas role="img" aria-label="Continuous zoom through a simulation of gas falling toward the black hole in M87, from a view 25 kiloparsecs across to one 250 milliparsecs across"></canvas>
+  </div>
+  <div class="wrap fall-words">
+    <output aria-live="off"><strong data-width>25.0 kpc</strong><span data-rg>80 million <i>r</i><sub>g</sub> across</span></output>
+    <p data-caption>Hot gas fills the galaxy. The bright knot at the center holds everything that follows.</p>
+    <p class="quiet">Projected gas density at 920 Myr. Colors rescale with depth. Ha &amp; Li 2027, in prep.</p>
+  </div>
+  <div class="wrap fall-deck">
+    <div class="hand">
+      <button type="button" class="act" data-play><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><span>Pause</span></button>
+      <span class="cue"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 4L1 8l4 4M11 4l4 4-4 4M1.5 8h13"/></svg>Drag to zoom</span>
+    </div>
+    <div class="depth">
+      <div class="marks">
+        <button type="button" data-s="0" style="left:0%" aria-pressed="true"><span>Halo</span><small>25 kpc</small></button>
+        <button type="button" data-s="1" style="left:20%" aria-pressed="false"><span>Filaments</span><small>2.5 kpc</small></button>
+        <button type="button" data-s="2" style="left:40%" aria-pressed="false"><span>Tilted disk</span><small>250 pc</small></button>
+        <button type="button" data-s="3" style="left:60%" aria-pressed="false"><span>Warped disk</span><small>25 pc</small></button>
+        <button type="button" data-s="4" style="left:80%" aria-pressed="false"><span>Inner warp</span><small>2.5 pc</small></button>
+        <button type="button" data-s="5" style="left:100%" aria-pressed="false"><span>Inner disk</span><small>250 mpc</small></button>
+      </div>
+      <div class="ruler"><svg aria-hidden="true"></svg><input type="range" min="0" max="5" step="0.005" value="0" aria-label="Width of the view, logarithmic"></div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+  <div class="epochs">
+    <h3>A kiloparsec-scale disk settles out of turbulent filaments</h3>
+    <p class="lead" style="font-size:var(--t-body)">Cool gas accretes in turbulent filaments and settles into a disk about a kiloparsec wide.</p>
+    <div class="three">
+      <figure><a class="zoom" href="assets/figures/panels/m87-disk-density-920myr.webp" data-caption="Projected gas density at 0.92 Gyr, in a window 2.5 kpc across. Ha &amp; Li 2027, in prep."><img src="assets/figures/panels/m87-disk-density-920myr.webp" width="1078" height="1078" fetchpriority="low" alt="Ragged filaments of cool gas"></a><figcaption>0.92 Gyr</figcaption></figure><figure><a class="zoom" href="assets/figures/panels/m87-disk-density-1450myr.webp" data-caption="Projected gas density at 1.45 Gyr, in a window 2.5 kpc across. Ha &amp; Li 2027, in prep."><img src="assets/figures/panels/m87-disk-density-1450myr.webp" width="1078" height="1078" fetchpriority="low" alt="A thick disk seen edge-on with a bright ring at its center"></a><figcaption>1.45 Gyr</figcaption></figure><figure><a class="zoom" href="assets/figures/panels/m87-disk-density-1800myr.webp" data-caption="Projected gas density at 1.80 Gyr, in a window 2.5 kpc across. Ha &amp; Li 2027, in prep."><img src="assets/figures/panels/m87-disk-density-1800myr.webp" width="1078" height="1078" fetchpriority="low" alt="A bright spiral disk, tilted toward the viewer"></a><figcaption>1.80 Gyr</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="rate-block">
+    <div class="stack">
+      <h3>Most of the Bondi-scale accretion flow never ends up inside the black hole</h3>
+      <p>At 930 Myr, the net inflow rate falls toward the black hole as roughly <i>r</i><sup>0.40</sup> (dashed). Cool gas settles into a disk at the mesoscale, so the net inflow rate is much lower than expected at the Bondi scale. The Bondi model provides a good estimate of the hot gas accretion but cannot account for cool gas.</p>
+      <p>At the accretion sink, 50 gravitational radii from the black hole, only about 1% of the kiloparsec-scale inflow rate is accreted onto the black hole.</p>
+      <p class="quiet rate-readout" aria-live="off"></p>
+    </div>
+    <div>
+      <ul class="chart-key"><li><i class="bar" style="--c:#eef3f6"></i>Net inflow</li><li><i class="bar" style="--c:#58b9d6"></i>Inflowing cool gas</li><li><i class="bar" style="--c:#e06158"></i>Inflowing hot gas</li><li><i class="bar dash" style="--c:#90a8ba"></i>Fit, slope 0.40</li><li><i class="ring" style="--c:#eef3f6"></i>Bondi estimate</li></ul>
+      <svg class="chart rate" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="Net inflow rate, and the inflow of hot and of cool gas, against distance from the black hole, on logarithmic axes. The net rate drops from about 20 solar masses per year at 20 kiloparsecs to about 0.02 at 0.02 parsecs. Use the arrow keys to read values."></svg>
+    </div>
+  </div>
+
+</div></section>
+
+<section class="project" id="awesom"><div class="wrap">
+  <div class="project-head">
+    <h2>Finding current sheets with aweSOM</h2>
+    <div class="text stack">
+      <p>MHD turbulence is intermittent in strongly magnetized regions and forms thin sheets of electric current. The sheets undergo tearing instability, which drives magnetic reconnection that heats plasma and accelerates particles.</p>
+      <p>As a predoctoral fellow at the Simons Foundation, I developed aweSOM to segment and track current sheets in three-dimensional plasma simulations with self-organizing maps. It needs no labeled data, and combines an ensemble of independently trained maps into one segmentation.</p>
+      <div class="links"><a href="https://github.com/tvh0021/aweSOM">Code on GitHub</a><a href="https://awesom.readthedocs.io/">Documentation</a><a href="https://doi.org/10.3847/2041-8213/add47b">ApJ Letters paper</a><a href="https://joss.theoj.org/papers/10.21105/joss.07613">JOSS paper</a></div>
+    </div>
+  </div>
+  <div class="binary" data-plane="meridional">
+    <div class="split">
+      <img data-in="orbital" src="assets/figures/bbh/bbh-orbital-jb.webp" width="1920" height="1080" loading="lazy" draggable="false" alt="Ratio of electric current to magnetic field in the orbital plane of two black holes, joined by a bright turbulent bridge" hidden>
+      <img data-in="meridional" src="assets/figures/bbh/bbh-meridional-jb.webp" width="1920" height="1080" loading="lazy" draggable="false" alt="The same ratio in a vertical cut through both black holes, with a jet above and below each one">
+      <span class="tag">|<i class="cur">J</i>| / |<i>B</i>|</span>
+      <div class="found">
+        <img data-in="orbital" src="assets/figures/bbh/bbh-orbital-sce.webp" width="1920" height="1080" loading="lazy" draggable="false" alt="Structures aweSOM found in the orbital plane, mostly equatorial sheets" hidden>
+        <img data-in="meridional" src="assets/figures/bbh/bbh-meridional-sce.webp" width="1920" height="1080" loading="lazy" draggable="false" alt="Structures aweSOM found in the vertical cut: equatorial sheets between the black holes, jet sheets above and below">
+        <span class="tag">aweSOM</span>
+      </div>
+      <div class="beam" role="slider" tabindex="0" aria-label="Divider between the current map and the aweSOM structures" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div>
+    </div>
+    <div class="binary-deck">
+      <div class="controls"><div class="segmented planes" role="group" aria-label="Plane of the slice"><button type="button" data-value="meridional" aria-pressed="true">Meridional plane</button><button type="button" data-value="orbital" aria-pressed="false">Orbital plane</button></div><button type="button" class="pause" aria-pressed="false" aria-label="Pause the sweep"></button></div>
+      <ul class="found-key" aria-label="Structures found by aweSOM"><li><i style="--c:#5eb8eb"></i>Equatorial sheet</li><li><i style="--c:#d47ea8"></i>Jet sheet</li><li><i style="--c:#e5a11a"></i>Core</li></ul>
+    </div>
+    <div class="binary-words">
+      <h3>Current sheets around binary black holes</h3>
+      <div class="stack">
+        <p>I improved the throughput of aweSOM to process data from high-resolution GRMHD simulations with up to 10<sup>12</sup> data points.</p>
+        <div class="links"><a class="zoom" href="assets/figures/bbh/bbh-plasmoid-chain.webp" data-alt="Four panels of a thin, bright current sheet between the jets. The left pair shows the ratio of current to magnetic field, the right pair the structures aweSOM found. The second panel of each pair adds magnetic field lines, O-points and X-points along the sheet." data-caption="A plasmoid chain between the jets. Left: |J|/|B|. Right: the same region as segmented by aweSOM. The second panel of each pair adds magnetic field lines. Circles mark O-points, at the centers of plasmoids, and crosses mark X-points, where field lines reconnect.">Plasmoid chain between the jets</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="cubes tall"><div class="cube" data-viewer="sheet">
+    <div class="cube-stage" data-state="idle">
+      <img src="assets/figures/bbh/bbh-sheet-3d.webp" width="1200" height="1500" loading="lazy" alt="A thin upright current sheet between two black holes, with cyan magnetic field lines on one side of it and red ones on the other">
+      <canvas role="application" aria-roledescription="3D view" aria-label="Three-dimensional view of the current sheet between the two jets, with magnetic field lines colored by direction. Drag or use the arrow keys to turn it."></canvas>
+      <span class="tag note" hidden></span>
+    </div>
+    <div class="cube-deck">
+      <div class="chart-key layers" role="group" aria-label="Layers"><button type="button" data-layer="sheet" aria-pressed="true"><i style="--c:#d6c9b3"></i>Current sheet</button><button type="button" data-layer="lines" aria-pressed="true"><i class="bar" style="--c:#58b9d6"></i><i class="bar" style="--c:#e06158"></i>Magnetic field lines</button></div>
+      <button type="button" class="pause" aria-pressed="false" aria-label="Stop the rotation"></button>
+    </div>
+    <div class="cube-words stack">
+      <h3>Current sheets at the jet boundary</h3>
+      <p>aweSOM detects current sheets between the jets. Magnetic field lines show where the field reverses direction and reconnects across the sheet.</p>
+      <p class="quiet">Drag to turn the view. Pinch, or hold Ctrl and scroll, to zoom.</p>
+    </div>
+  </div></div>
+  <div class="scanner scanner-grid" data-view="merged">
+    <div>
+        <div class="scan-stage">
+          <img src="assets/figures/panels/plasma-jpar-slice.webp" width="917" height="917" alt="Parallel current in a slice of plasma turbulence, red and blue for opposite directions">
+          <canvas aria-hidden="true"></canvas>
+          <div class="beam" role="slider" tabindex="0" aria-label="Scanner position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="6"></div>
+        </div>
+      </div>
+    <div class="stack">
+      <h3>Single and double sheets in pair-plasma turbulence</h3>
+      <div class="controls"><div class="segmented views" role="group" aria-label="Structures shown behind the beam"><button type="button" data-value="raw" aria-pressed="false">Raw current</button><button type="button" data-value="clusters" aria-pressed="false">Seven clusters</button><button type="button" data-value="merged" aria-pressed="true">Single and double</button></div><button type="button" class="pause" aria-pressed="false" aria-label="Pause the scan"></button></div>
+      <div class="legends">
+      <p data-legend="raw" hidden>The current <i>j</i><sub>∥</sub> flowing along the magnetic field. Red and blue run in opposite directions, and the darkest threads are the sheets. The slice is 128 cells on a side.</p>
+      <div data-legend="clusters" class="stack" hidden><p>aweSOM sorts every cell into one of seven groups, using four measured quantities and no labels.</p><ul class="key"><li><i style="--c:#1f77b4"></i><span>Current sheet, against the field</span><span>5.4%</span></li><li><i style="--c:#ff7f0e"></i><span>Between double sheets, against the field</span><span>1.7%</span></li><li><i style="--c:#2ca02c"></i><span>Between double sheets, along the field</span><span>1.1%</span></li><li><i style="--c:#d62728"></i><span>Strong electric field, against the magnetic field</span><span>2.5%</span></li><li><i style="--c:#9467bd"></i><span>Current sheet, along the field</span><span>3.3%</span></li><li><i style="--c:#8c564b"></i><span>Strong electric field, along the magnetic field</span><span>1.5%</span></li><li><i style="--c:transparent;box-shadow:inset 0 0 0 1px #90a8ba"></i><span>Background plasma</span><span>84.5%</span></li></ul><p class="quiet">Volume-filling fraction of each group in a decaying turbulence simulation.</p></div>
+      <div data-legend="merged"><p>Merged into physical structures, the sheets split into two kinds. Double sheets are pairs of opposite current, side by side.</p><figure class="volume">
+        <figcaption>Volume-filling fraction of current sheets in a decaying turbulence simulation</figcaption>
+        <p><span><b class="double">9.1%</b> in double sheets</span><span><b class="single">1.5%</b> in single sheets</span></p>
+      </figure></div>
+      </div>
+      <p class="quiet">Particle-in-cell simulation of relativistic electron-positron turbulence. Ha et al. 2025.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="project" id="turbulence"><div class="wrap">
+  <div class="project-head">
+    <h2>Turbulence traced by young stars</h2>
+    <div class="text stack">
+      <p>Stars form in the dense cores of turbulent molecular clouds, so newborn stars should inherit the turbulent motions of their natal gas and trace them in full 3D position and velocity.</p>
+      <p>Using Gaia astrometry and APOGEE-2, I measured the velocity structure functions of young stars in four nearby regions and compared them with Hα and CO gas. The turbulent scaling is universal in all four regions, with evidence of supernova energy injection in Orion and Ophiuchus.</p>
+      <div class="links"><a href="https://doi.org/10.3847/1538-4357/ac76bf">2022 paper</a><a href="https://doi.org/10.3847/2041-8213/abd8c9">2021 paper</a><a href="https://www.youtube.com/watch?v=MugMF6rlCkE">AAS interview</a></div>
+    </div>
+  </div>
+  <div class="controls"><div class="segmented regions" role="group" aria-label="Star-forming region"><button type="button" data-value="Orion" aria-pressed="true">Orion</button><button type="button" data-value="Ophiuchus" aria-pressed="false">Ophiuchus</button><button type="button" data-value="Perseus" aria-pressed="false">Perseus</button><button type="button" data-value="Taurus" aria-pressed="false">Taurus</button></div><button type="button" class="pause" aria-pressed="false" aria-label="Stop the rotation"></button></div>
+  <div class="clouds">
+    <div class="space"><canvas tabindex="0" role="application" aria-roledescription="3D view" aria-label="Three-dimensional map of 3,419 young stars around the Sun in Orion, Ophiuchus, Perseus and Taurus. Drag or use the arrow keys to turn it."></canvas><noscript><img src="clouds-poster.webp" width="2160" height="1515" loading="lazy" alt="Map of 3,419 young stars around the Sun in Orion, Ophiuchus, Perseus and Taurus"></noscript></div>
+    <figure class="vsf">
+      <h3>Orion</h3>
+      <ul class="chart-key"><li><i style="--c:#58b9d6"></i>Young stars</li><li><i class="box" style="--c:#e06158"></i>Hα gas</li></ul>
+      <svg class="chart" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="Velocity structure function"></svg>
+      <p class="probe">Point at the chart to read values.</p>
+      <figcaption class="read"></figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section class="earlier" id="earlier"><div class="wrap">
+  <h2>Earlier work</h2>
+  <article class="pair">
+    <div class="film">
+      <div class="film-frame"><video src="assets/media/bns-merger.mp4" poster="assets/media/bns-merger-poster.webp" width="1500" height="941" muted playsinline controls preload="none" aria-label="Simulated merger of two neutron stars, in grayscale"></video></div>
+      <div class="controls"><p class="quiet">A binary neutron star merger that results in a hypermassive neutron star remnant.</p><button type="button" class="plain">Play</button></div>
+    </div>
+    <div class="text stack">
+      <h3>Binary neutron stars</h3>
+      <p>As an undergraduate at RIT’s Center for Computational Relativity and Gravitation from 2018 to 2020, I modified and documented the LORENE initial-data code to generate physically motivated binary neutron stars before merger. I also ran GRMHD simulations of mergers with the Einstein Toolkit and presented the results at the 2019 Midwest Relativity Meeting.</p>
+      <div class="links"><a href="assets/bns_pres.pdf">Presentation (PDF)</a><a class="zoom" href="assets/binary-neutron-stars.JPG" data-caption="Binary neutron star simulation." data-paper>Simulation image</a></div>
+    </div>
+  </article>
+  <article class="pair flip">
+    <div class="figs"><figure><a class="zoom mount" href="assets/weak-line-quasars.webp" data-caption="C IV distance against Eddington ratio. Weak-line quasars sit at the high end of one relation. Ha et al. 2023, ApJ 950, 97." data-paper><img src="assets/weak-line-quasars.webp" width="1400" height="945" fetchpriority="low" alt="C IV distance against Eddington ratio for ordinary and weak-line quasars"></a><figcaption>C IV distance against accretion rate.</figcaption></figure></div>
+    <div class="text stack">
+      <h3>Weak-line quasars</h3>
+      <p>Weak-line quasars are luminous active galactic nuclei whose spectra show unusually faint Lyα + N V emission, C IV emission, or both. I found that C IV properties follow accretion rate across weak-line and ordinary quasars alike. That makes the weak-line group the tail of one population, and not a class of its own.</p>
+      <div class="links"><a href="https://doi.org/10.3847/1538-4357/acd04d">Read the paper</a></div>
+    </div>
+  </article>
+  <article class="pair">
+    <div class="figs">
+      <figure><a class="zoom" href="assets/neural-style-transfer.webp" data-caption="Hα map of the Milky Way with regions matched to the Orion reference by neural style transfer."><img src="assets/neural-style-transfer.webp" width="1800" height="574" fetchpriority="low" alt="Milky Way Hα map with star-forming regions outlined by neural style transfer"></a><figcaption class="quiet" style="margin-top:12px">Regions that match Orion, found by neural style transfer.</figcaption></figure>
+    </div>
+    <div class="text stack">
+      <h3>Star-forming regions by neural style transfer</h3>
+      <p>I helped master’s students in the AI summer program at the University of North Texas apply the pretrained VGG-19 network to Milky Way maps from the Wisconsin H-Alpha Mapper. With the Orion complex as a reference, it picked out other star-forming regions, a quick way to choose targets for future surveys.</p>
+      <div class="links"><a href="assets/neuralstyletransfer_pres.pdf">Poster (PDF)</a><a class="zoom" href="assets/figures/awesom-halpha-sky.webp" data-caption="Preliminary: aweSOM ensemble signal on the Wisconsin H-Alpha Mapper sky. From the PhD dissertation, chapter 5." data-paper>A later test with aweSOM on the same sky</a></div>
+    </div>
+  </article>
+</div></section>
 </main>
-<dialog class="lightbox" aria-label="Full-size figure"><button type="button" class="close">Close</button><img alt=""></dialog>
-<script src="lightbox.js"></script>
-<footer class="site-foot"><div class="wrap"><span>Trung Ha, PhD</span><ul class="foot-links"><li><a href="https://scholar.google.com/citations?hl=en&amp;user=XwPs9zsAAAAJ&amp;view_op=list_works" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a></li><li><a href="https://github.com/tvh0021" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li><li><a href="https://www.linkedin.com/in/trung-ha-24a16v/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li></ul><a href="mailto:vinhtrungha99@gmail.com">vinhtrungha99@gmail.com</a></div></footer>
+<footer class="foot"><div class="wrap"><span class="name">Trung Ha, PhD</span><ul><li><a href="https://scholar.google.com/citations?hl=en&amp;user=XwPs9zsAAAAJ&amp;view_op=list_works" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a></li><li><a href="https://github.com/tvh0021" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li><li><a href="https://www.linkedin.com/in/trung-ha-24a16v/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li></ul><a class="mail" href="mailto:vinhtrungha99@gmail.com">vinhtrungha99@gmail.com</a></div></footer>
+<script type="module" src="m87-zoom.js"></script>
+<script type="module" src="plasma-scanner.js"></script>
+<script type="module" src="bbh-sheet.js"></script>
+<script type="module" src="widgets.js"></script>
+<script type="module" src="lightbox.js?v=2"></script>
 </body>
 </html>

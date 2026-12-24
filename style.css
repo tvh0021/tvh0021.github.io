@@ -435,10 +435,10 @@ main:has(> .top-sky) { position: relative; isolation: isolate; }
 }
 @media (max-width: 520px) {
   :root { --t-body: 1rem; --t-lg: 1.0625rem; }
-  .hero { padding-top: 250px; }
-  /* the portrait sits to the right of the role, above the biography */
-  .bio { position: static; grid-template-columns: minmax(0, 1fr); margin-top: 20px; }
-  .bio img { position: absolute; right: 0; top: -116px; width: 84px; height: 104px; }
+  .hero { padding-top: 200px; }
+  /* the portrait is set into the biography, and the lines follow its edge */
+  .bio { display: block; margin-top: 20px; }
+  .bio img { float: right; width: min(28vw, 116px); height: auto; aspect-ratio: 84 / 104; margin: 6px 0 8px 14px; shape-outside: inset(0 round 999px); shape-margin: 14px; }
   .segmented button { padding-inline: .9em; font-size: var(--t-sm); }
   .split .tag { top: 10px; right: 10px; font-size: var(--t-xs); }
   .split .found .tag { left: 10px; }
